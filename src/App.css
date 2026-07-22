@@ -1,0 +1,70 @@
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
+}
+
+
+main {
+  position: relative;
+
+  ul {
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      &::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(100% + 0.5rem);
+        border-bottom: 1px solid #666;
+      }
+
+      .text {
+        flex: 1;
+        transition: color 0.2s ease-in-out;
+      }
+
+      button {
+        border-radius: 50%;
+        padding: 0;
+        width: 3.5rem;
+        height: 3.5rem;
+        color: #aaa;
+        transition: color 0.2s ease-in-out;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+
+    }
+
+    li.completed .text {
+      text-decoration: line-through;
+      color: #aaa;
+    }
+  }
+
+  input[type="text"] {
+    position: absolute;
+    bottom: -5rem;
+    left: 1.5rem;
+    right: 4rem;
+  }
+}
